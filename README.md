@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋 I'm Ibrahim Herisha
 
-<!--
-**ibrahimherisha/ibrahimherisha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 💻 Frontend Developer
 
-Here are some ideas to get you started:
+I build responsive and modern web interfaces using:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- HTML
+- CSS
+- JavaScript
+- Bootstrap
+
+---
+
+### 🚀 Currently Working On
+- Improving my frontend skills
+- Building real-world projects
+- Expanding into React soon
+
+---
+
+### 📫 Connect With Me
+- LinkedIn: https://www.linkedin.com/in/ibrahim-herisha-542075229/
+
+---
+
+⭐ Always learning. Always building.
